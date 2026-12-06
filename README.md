@@ -20,7 +20,7 @@ A full-stack task management web application built with React, TypeScript, Vite,
 
 ## Prerequisites
 
-- **Node.js** `>= 20`
+- **Node.js** `>= 22.12.0`
 - **npm**
 
 ## Installation
